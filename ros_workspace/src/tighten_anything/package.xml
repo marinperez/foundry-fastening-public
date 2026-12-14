@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>tighten_anything</name>
+  <version>0.1.0</version>
+  <description>Find a part with a flat top (any shape), find its screws (any number, any layout), tighten them in a random order (RO1 + Atlas Copco).</description>
+  <maintainer email="foundry@todo.todo">foundry</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>moveit_msgs</depend>
+  <depend>charuco_servo</depend>
+  <depend>screw_perception</depend>
+  <depend>screw_align</depend>
+  <depend>screw_tightening</depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

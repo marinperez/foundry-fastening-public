@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypelevel="1"?>
+<package format="3">
+  <name>screw_align</name>
+  <version>0.1.0</version>
+  <description>Live camera tracking of one screw head (or ChArUco corner) and closed-loop alignment of the bit tip over it.</description>
+  <maintainer email="foundry@todo.todo">foundry</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>charuco_servo</depend>
+  <depend>screw_perception</depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

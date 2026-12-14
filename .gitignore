@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+build/
+install/
+log/
+*.npz
+*.bak_*
+.DS_Store

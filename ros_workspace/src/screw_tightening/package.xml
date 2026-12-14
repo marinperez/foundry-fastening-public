@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>screw_tightening</name>
+  <version>0.1.0</version>
+  <description>Find the ring, find its screws, tighten each one with the Atlas Copco screwdriver (RO1).</description>
+  <maintainer email="foundry@todo.todo">foundry</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>moveit_msgs</depend>
+  <depend>charuco_servo</depend>
+  <depend>screw_perception</depend>
+  <depend>screw_align</depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ro1_moveit_config</exec_depend>
+  <exec_depend>tf_listener</exec_depend>
+  <exec_depend>foxglove_bridge</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
